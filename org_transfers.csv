@@ -1,0 +1,66 @@
+employee_id,transfer_date,from_org,to_org
+E00005,2024-01-12,Customer Success,Product
+E00005,2023-10-06,Product,Engineering
+E00010,2022-12-22,IT,Marketing
+E00010,2022-06-28,Marketing,Sales
+E00018,2023-07-21,Sales,Design
+E00032,2024-05-17,Marketing,Product
+E00032,2023-03-21,Product,Legal
+E00033,2023-03-26,Design,Product
+E00033,2023-08-28,Product,IT
+E00036,2022-05-15,Customer Success,People
+E00036,2022-07-21,People,Engineering
+E00039,2023-08-01,IT,Engineering
+E00062,2024-10-24,People,Product
+E00065,2024-09-17,People,Sales
+E00066,2023-05-31,Marketing,Sales
+E00066,2024-09-20,Sales,Legal
+E00068,2024-06-27,Product,IT
+E00082,2023-10-31,Customer Success,Engineering
+E00086,2024-12-21,Legal,Sales
+E00096,2023-07-05,People,Legal
+E00100,2023-08-16,Customer Success,People
+E00112,2024-10-03,Sales,Legal
+E00117,2022-09-02,Finance,IT
+E00144,2023-10-15,People,Marketing
+E00147,2023-04-04,People,Engineering
+E00151,2024-10-25,Legal,Design
+E00157,2022-08-09,Design,People
+E00157,2024-03-22,People,Customer Success
+E00168,2023-09-29,People,Marketing
+E00168,2023-03-24,Marketing,Design
+E00176,2024-01-04,Customer Success,Sales
+E00178,2023-09-24,People,Customer Success
+E00178,2023-09-22,Customer Success,Product
+E00183,2024-12-05,Product,Finance
+E00183,2023-10-31,Finance,Product
+E00186,2024-06-23,Product,Customer Success
+E00186,2024-08-15,Customer Success,Marketing
+E00192,2024-04-18,Engineering,Legal
+E00194,2023-08-04,Marketing,Legal
+E00194,2023-11-13,Legal,Product
+E00197,2023-07-18,Marketing,People
+E00204,2024-11-28,Sales,Product
+E00211,2023-02-16,People,Legal
+E00222,2024-03-10,IT,Marketing
+E00235,2024-09-03,Finance,IT
+E00235,2024-07-06,IT,Customer Success
+E00243,2023-09-14,Design,IT
+E00243,2023-11-23,IT,Sales
+E00260,2024-04-28,Legal,Product
+E00268,2024-03-18,People,Engineering
+E00268,2023-11-21,Engineering,Sales
+E00281,2023-02-22,IT,Marketing
+E00294,2023-11-06,Engineering,Product
+E00294,2024-10-19,Product,Sales
+E00303,2023-03-04,Sales,Product
+E00303,2023-04-27,Product,People
+E00307,2024-07-30,Product,Marketing
+E00320,2024-12-29,Design,Finance
+E00320,2024-10-25,Finance,Customer Success
+E00327,2024-05-09,Legal,Design
+E00328,2023-08-14,Product,Customer Success
+E00332,2024-02-24,Design,Customer Success
+E00344,2024-09-26,Design,Sales
+E00344,2024-04-06,Sales,Marketing
+E00349,2023-03-26,Marketing,Product
